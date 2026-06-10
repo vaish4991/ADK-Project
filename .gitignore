@@ -53,3 +53,8 @@ service-account.json
 
 .db
 mcp_tool_box/toolbox
+
+.env
+.adk_env/
+__pycache__/
+*.pyc
